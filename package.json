@@ -1,0 +1,21 @@
+{
+  "name": "labpracticalexam",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/JAGDISH-TECH-STUDENT/LabPracticalExam#readme",
+  "bugs": {
+    "url": "https://github.com/JAGDISH-TECH-STUDENT/LabPracticalExam/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/JAGDISH-TECH-STUDENT/LabPracticalExam.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node server.js"
+  }
+}
