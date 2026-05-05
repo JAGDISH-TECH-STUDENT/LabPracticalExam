@@ -1,16 +1,10 @@
 const express = require('express');
 const app = express();
 const PORT = 3000;
-
-// Middleware
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
-
-// Import routes
-const publicRoute = require('./Routes/public');
-const privateRoute = require('./Routes/private');
-
-// Route registration
+const publicRoute = require('./src/public');
+const privateRoute = require('./src/private');
 app.use(publicRoute);
 app.use(privateRoute);
 
